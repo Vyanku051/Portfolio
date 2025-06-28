@@ -1,0 +1,103 @@
+/*--------------------------------------------------------------
+# Resume Section
+--------------------------------------------------------------*/
+.resume {
+  background: #2A2E36; /* right/cloudy area background */
+  padding: 80px 0;
+}
+
+.resume-spaced {
+  margin-top: 80px;
+}
+
+.resume-heading-centered {
+  text-align: center;
+  font-size: 2.7rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  background: linear-gradient(135deg, #E041A2 0%, #F77F4B 30%, #FBAA3D 70%, #FEC851 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 1.2rem;
+  margin-top: 0;
+}
+
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeInUpResume 1s forwards;
+}
+
+@keyframes fadeInUpResume {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.resume .resume-title {
+  color: #F77F4B; /* coral */
+  font-size: 26px;
+  font-weight: 700;
+  margin: 20px 0;
+  text-align: left;
+}
+
+.resume .resume-item {
+  background: rgba(28, 30, 37, 0.9); /* middle area with transparency */
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(224, 65, 162, 0.1);
+  padding: 24px 20px 20px 32px;
+  margin-bottom: 24px;
+  border-left: 4px solid #E041A2; /* bright pink/magenta */
+  position: relative;
+  border: 1px solid rgba(224, 65, 162, 0.2);
+}
+
+.resume .resume-item::before {
+  content: "";
+  position: absolute;
+  top: 18px;
+  left: -13px;
+  width: 18px;
+  height: 18px;
+  background: #2A2E36; /* right/cloudy area */
+  border: 3px solid #E041A2; /* bright pink/magenta */
+  border-radius: 50%;
+  z-index: 2;
+}
+
+.resume .resume-item h4 {
+  font-size: 18px;
+  font-weight: 600;
+  text-transform: uppercase;
+  line-height: 1.2;
+  color: #f8fafc; /* light gray text */
+  margin-bottom: 10px;
+}
+
+.resume .resume-item h5 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  padding: 5px 15px;
+  display: inline-block;
+  background: rgba(224, 65, 162, 0.2); /* bright pink/magenta with transparency */
+  border-radius: 4px;
+  color: #F77F4B; /* coral */
+}
+
+.resume .resume-item ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.resume .resume-item ul li {
+  padding-bottom: 10px;
+  color: #cccccc; /* light gray */
+}
+
+.resume .resume-item:last-child {
+  padding-bottom: 0;
+}

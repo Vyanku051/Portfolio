@@ -1,0 +1,98 @@
+/*--------------------------------------------------------------
+# Skills Section
+--------------------------------------------------------------*/
+.skills {
+  background: #1C1E25; /* middle area background */
+  padding: 80px 0;
+}
+
+.skills .section-title h2 {
+  text-align: center;
+  font-size: 2.7rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  background: linear-gradient(135deg, #E041A2 0%, #F77F4B 30%, #FBAA3D 70%, #FEC851 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 1.2rem;
+  margin-top: 0;
+}
+
+.skills .section-title p {
+  font-size: 18px;
+  line-height: 1.6;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  color: #f8fafc; /* light gray text */
+}
+
+.skills .progress {
+    height: 60px;
+    background: none;
+    border-radius: 0;
+    display: block;
+    margin-bottom: 25px;
+  }
+  
+  .skills .progress .skill {
+    color: #f8fafc; /* light gray text */
+    font-family: var(--heading-font);
+    font-weight: 600;
+    text-transform: uppercase;
+    margin: 0 0 12px 0;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+  }
+  
+  .skills .progress-bar-wrap {
+    height: 20px;
+    background: rgba(28, 30, 37, 0.8); /* middle area with transparency */
+    border-radius: 25px;
+    box-shadow: 
+      inset 0 2px 4px rgba(0,0,0,0.3),
+      0 2px 8px rgba(224, 65, 162, 0.2);
+    overflow: hidden;
+    position: relative;
+    border: 2px solid rgba(224, 65, 162, 0.3);
+  }
+  
+  .skills .progress-bar {
+    height: 100%;
+    width: 0;
+    background: linear-gradient(135deg, #E041A2 0%, #F77F4B 100%);
+    border-radius: 18px;
+    box-shadow: 
+      0 2px 8px rgba(224, 65, 162, 0.4),
+      inset 0 1px 0 rgba(255,255,255,0.2);
+    transition: width 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .skills .progress-bar::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    animation: shimmer 2s infinite;
+  }
+  
+  @keyframes shimmer {
+    0% { left: -100%; }
+    100% { left: 100%; }
+  }
+  
+  .skills .progress .val {
+    color: #E041A2; /* bright pink/magenta */
+    font-weight: 700;
+    margin-left: 8px;
+    font-size: 16px;
+  }
+  

@@ -1,0 +1,19 @@
+{
+  "short_name": "Vyankatesh Portfolio",
+  "name": "Vyankatesh Magare | Portfolio",
+  "icons": [
+    {
+      
+    },
+    {
+     
+    },
+    {
+     
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#E041A2",
+  "background_color": "#111219"
+}

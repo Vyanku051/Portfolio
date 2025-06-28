@@ -1,0 +1,67 @@
+/*--------------------------------------------------------------
+# Global Footer
+--------------------------------------------------------------*/
+.footer {
+    color: #f8fafc; /* light gray text */
+    background-color: #111219; /* top-left area background */
+    font-size: 14px;
+    text-align: center;
+    padding: 30px 0;
+    position: relative;
+  }
+  
+  .footer h3 {
+    font-size: 36px;
+    font-weight: 700;
+    margin: 0 0 15px 0;
+    background: linear-gradient(135deg, #E041A2 0%, #F77F4B 30%, #FBAA3D 70%, #FEC851 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .footer p {
+    font-size: 15px;
+    font-style: italic;
+    margin: 0 0 30px 0;
+    color: #cccccc; /* light gray */
+  }
+  
+  .footer .social-links {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .footer .social-links a {
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #E041A2 0%, #F77F4B 100%);
+    color: #ffffff;
+    margin: 0 4px;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    transition: background-color 0.3s, color 0.3s, transform 0.3s;
+  }
+  
+  .footer .social-links a:hover {
+    background: linear-gradient(135deg, #F77F4B 0%, #FBAA3D 100%);
+    text-decoration: none;
+    transform: translateY(-2px);
+  }
+  
+  .footer .copyright {
+    padding-top: 25px;
+    border-top: 1px solid rgba(224, 65, 162, 0.3); /* bright pink/magenta with transparency */
+    color: #cccccc; /* light gray */
+  }
+  
+  .footer .credits {
+    font-size: 13px;
+    padding-top: 5px;
+    color: #cccccc; /* light gray */
+  }
