@@ -36,3 +36,573 @@
     transform: rotate(360deg);
   }
 }
+
+/* ========================================
+   MOBILE RESPONSIVE STYLES
+   ======================================== */
+
+/* Global Mobile Optimizations */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Container Responsive */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Mobile Navigation */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 15px;
+  }
+  
+  /* Improve touch targets */
+  button, .btn, a {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  
+  /* Better text readability */
+  body {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  
+  /* Prevent horizontal scroll */
+  .row, .col, [class*="col-"] {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+
+/* Extra Small Devices (phones, 480px and down) */
+@media (max-width: 480px) {
+  .container {
+    padding: 0 10px;
+  }
+  
+  /* Reduce font sizes for better mobile readability */
+  h1 { font-size: 1.8rem !important; }
+  h2 { font-size: 1.5rem !important; }
+  h3 { font-size: 1.3rem !important; }
+  h4 { font-size: 1.1rem !important; }
+  
+  /* Improve button sizing */
+  .btn {
+    padding: 12px 20px !important;
+    font-size: 14px !important;
+    min-width: 120px !important;
+  }
+  
+  /* Better spacing for mobile */
+  .section {
+    padding: 40px 0 !important;
+  }
+  
+  /* Improve form elements */
+  input, textarea, select {
+    font-size: 16px !important; /* Prevents zoom on iOS */
+    padding: 12px 15px !important;
+  }
+}
+
+/* Small Devices (tablets, 481px to 768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+  .container {
+    padding: 0 20px;
+  }
+  
+  h1 { font-size: 2.2rem !important; }
+  h2 { font-size: 1.8rem !important; }
+  h3 { font-size: 1.5rem !important; }
+  
+  .btn {
+    padding: 14px 24px !important;
+    font-size: 15px !important;
+  }
+}
+
+/* Medium Devices (tablets, 769px to 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .container {
+    padding: 0 30px;
+  }
+  
+  h1 { font-size: 2.5rem !important; }
+  h2 { font-size: 2rem !important; }
+  h3 { font-size: 1.7rem !important; }
+}
+
+/* Large Devices (desktops, 1025px and up) */
+@media (min-width: 1025px) {
+  .container {
+    padding: 0 40px;
+  }
+}
+
+/* ========================================
+   COMPONENT-SPECIFIC MOBILE STYLES
+   ======================================== */
+
+/* Hero Section Mobile Optimizations */
+@media (max-width: 768px) {
+  .hero-content {
+    grid-template-columns: 1fr !important;
+    gap: 2rem !important;
+    text-align: center !important;
+  }
+  
+  .profile-image-container {
+    width: 200px !important;
+    height: 200px !important;
+    margin: 0 auto !important;
+  }
+  
+  .hero-text {
+    order: 2 !important;
+  }
+  
+  .hero-profile {
+    order: 1 !important;
+  }
+  
+  .hero-title .name {
+    font-size: 2.5rem !important;
+    line-height: 1.2 !important;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.1rem !important;
+  }
+  
+  .hero-description {
+    font-size: 1rem !important;
+    line-height: 1.6 !important;
+  }
+  
+  .hero-cta {
+    flex-direction: column !important;
+    gap: 1rem !important;
+    align-items: center !important;
+  }
+  
+  .btn {
+    width: 100% !important;
+    max-width: 280px !important;
+  }
+  
+  .social-links {
+    justify-content: center !important;
+    gap: 1rem !important;
+  }
+  
+  .social-link {
+    width: 50px !important;
+    height: 50px !important;
+    font-size: 20px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-image-container {
+    width: 150px !important;
+    height: 150px !important;
+  }
+  
+  .hero-title .name {
+    font-size: 2rem !important;
+  }
+  
+  .hero-subtitle {
+    font-size: 1rem !important;
+  }
+  
+  .hero-description {
+    font-size: 0.95rem !important;
+  }
+  
+  .social-link {
+    width: 45px !important;
+    height: 45px !important;
+    font-size: 18px !important;
+  }
+}
+
+/* About Section Mobile Optimizations */
+@media (max-width: 768px) {
+  .about .row {
+    flex-direction: column !important;
+    gap: 2rem !important;
+  }
+  
+  .about .img-fluid {
+    width: 180px !important;
+    height: 180px !important;
+    margin: 0 auto !important;
+  }
+  
+  .about .content {
+    padding: 1.5rem 1rem !important;
+    margin-top: 0 !important;
+  }
+  
+  .about .content h2 {
+    font-size: 1.5rem !important;
+  }
+  
+  .about .content ul li {
+    font-size: 1rem !important;
+    margin-bottom: 12px !important;
+  }
+  
+  .about .container.section-title h2 {
+    font-size: 2rem !important;
+  }
+  
+  .about .container.section-title p {
+    font-size: 1rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .about .img-fluid {
+    width: 140px !important;
+    height: 140px !important;
+  }
+  
+  .about .content {
+    padding: 1rem 0.8rem !important;
+  }
+  
+  .about .content h2 {
+    font-size: 1.3rem !important;
+  }
+  
+  .about .content ul li {
+    font-size: 0.95rem !important;
+  }
+  
+  .about .container.section-title h2 {
+    font-size: 1.8rem !important;
+  }
+}
+
+/* Services Section Mobile Optimizations */
+@media (max-width: 768px) {
+  .services {
+    padding: 60px 0 !important;
+  }
+  
+  .services .col-lg-4.col-md-6 {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+    padding: 0 10px 20px 10px !important;
+  }
+  
+  .services .service-item {
+    min-width: auto !important;
+    max-width: 400px !important;
+    min-height: 200px !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+    padding: 24px 16px !important;
+  }
+  
+  .services .icon {
+    width: 80px !important;
+    height: 80px !important;
+    margin-bottom: 16px !important;
+  }
+  
+  .services .icon i {
+    font-size: 28px !important;
+  }
+  
+  .services h3 {
+    font-size: 20px !important;
+    margin: 8px 0 12px !important;
+  }
+  
+  .services p {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .services {
+    padding: 40px 0 !important;
+  }
+  
+  .services .service-item {
+    padding: 20px 12px !important;
+    min-height: 180px !important;
+  }
+  
+  .services .icon {
+    width: 70px !important;
+    height: 70px !important;
+  }
+  
+  .services .icon i {
+    font-size: 24px !important;
+  }
+  
+  .services h3 {
+    font-size: 18px !important;
+  }
+  
+  .services p {
+    font-size: 13px !important;
+  }
+}
+
+/* Contact Section Mobile Optimizations */
+@media (max-width: 768px) {
+  .contact.section {
+    margin-top: 60px !important;
+    padding-bottom: 40px !important;
+  }
+  
+  .contact .container.section-title h2 {
+    font-size: 2rem !important;
+  }
+  
+  .contact .container.section-title p {
+    font-size: 1rem !important;
+  }
+  
+  .contact .col-lg-4,
+  .contact .col-lg-8 {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin-bottom: 2rem !important;
+  }
+  
+  .contact .php-email-form,
+  .contact form {
+    padding: 1.5rem 1rem !important;
+  }
+  
+  .contact .info-item {
+    padding: 1rem 0.8rem !important;
+    margin-bottom: 1rem !important;
+  }
+  
+  .contact .info-item h3 {
+    font-size: 1rem !important;
+  }
+  
+  .contact .info-item p {
+    font-size: 0.9rem !important;
+  }
+  
+  .contact .php-email-form button[type="submit"],
+  .contact form button[type="submit"] {
+    width: 100% !important;
+    padding: 14px 20px !important;
+    font-size: 1rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact.section {
+    margin-top: 40px !important;
+    padding-bottom: 30px !important;
+  }
+  
+  .contact .container.section-title h2 {
+    font-size: 1.8rem !important;
+  }
+  
+  .contact .php-email-form,
+  .contact form {
+    padding: 1rem 0.8rem !important;
+  }
+  
+  .contact .info-item {
+    padding: 0.8rem 0.6rem !important;
+  }
+  
+  .contact .info-item i {
+    font-size: 1.2rem !important;
+  }
+  
+  .contact .info-item h3 {
+    font-size: 0.95rem !important;
+  }
+  
+  .contact .info-item p {
+    font-size: 0.85rem !important;
+  }
+}
+
+/* Footer Mobile Optimizations */
+@media (max-width: 768px) {
+  .footer {
+    padding: 20px 0 !important;
+  }
+  
+  .footer h3 {
+    font-size: 2rem !important;
+    margin-bottom: 10px !important;
+  }
+  
+  .footer p {
+    font-size: 14px !important;
+    margin-bottom: 20px !important;
+  }
+  
+  .footer .social-links {
+    margin-bottom: 20px !important;
+    gap: 0.5rem !important;
+  }
+  
+  .footer .social-links a {
+    width: 40px !important;
+    height: 40px !important;
+    font-size: 16px !important;
+  }
+  
+  .footer .copyright {
+    padding-top: 15px !important;
+    font-size: 13px !important;
+  }
+  
+  .footer .credits {
+    font-size: 12px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer h3 {
+    font-size: 1.8rem !important;
+  }
+  
+  .footer p {
+    font-size: 13px !important;
+  }
+  
+  .footer .social-links a {
+    width: 35px !important;
+    height: 35px !important;
+    font-size: 14px !important;
+  }
+}
+
+/* ========================================
+   UTILITY CLASSES FOR MOBILE
+   ======================================== */
+
+/* Hide elements on mobile */
+@media (max-width: 768px) {
+  .hide-mobile {
+    display: none !important;
+  }
+  
+  .show-mobile {
+    display: block !important;
+  }
+}
+
+/* Show elements on desktop */
+@media (min-width: 769px) {
+  .hide-desktop {
+    display: none !important;
+  }
+  
+  .show-desktop {
+    display: block !important;
+  }
+}
+
+/* Mobile-first spacing utilities */
+.mobile-padding {
+  padding: 1rem !important;
+}
+
+@media (min-width: 768px) {
+  .mobile-padding {
+    padding: 2rem !important;
+  }
+}
+
+/* Touch-friendly spacing */
+.touch-spacing {
+  margin: 0.5rem 0 !important;
+}
+
+@media (min-width: 768px) {
+  .touch-spacing {
+    margin: 1rem 0 !important;
+  }
+}
+
+/* ========================================
+   PERFORMANCE OPTIMIZATIONS
+   ======================================== */
+
+/* Reduce animations on mobile for better performance */
+@media (max-width: 768px) {
+  .particle {
+    animation-duration: 8s !important;
+  }
+  
+  .profile-image-container {
+    animation-duration: 4s !important;
+  }
+  
+  .scroll-arrow {
+    animation-duration: 2s !important;
+  }
+}
+
+/* Optimize for reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ========================================
+   ACCESSIBILITY IMPROVEMENTS
+   ======================================== */
+
+/* Better focus indicators for mobile */
+@media (max-width: 768px) {
+  button:focus,
+  input:focus,
+  textarea:focus,
+  a:focus {
+    outline: 2px solid #E041A2 !important;
+    outline-offset: 2px !important;
+  }
+}
+
+/* Improve contrast for better readability */
+@media (max-width: 768px) {
+  .text-muted {
+    color: #cccccc !important;
+  }
+  
+  .text-light {
+    color: #f8fafc !important;
+  }
+}
