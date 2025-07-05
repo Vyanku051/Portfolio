@@ -18,13 +18,13 @@ function Skills() {
 
       <div className="container" data-aos="fade-up" data-aos-delay="100">
         <div className="row skills-content skills-animation">
-          <div className="col-lg-6">
+          <div className="col-lg-6 col-md-6">
             <SkillBar name="HTML" value={100} />
             <SkillBar name="CSS" value={90} />
             <SkillBar name="JavaScript" value={75} />
             <SkillBar name="Fitness & Training Knowledge" value={100} />
           </div>
-          <div className="col-lg-6">
+          <div className="col-lg-6 col-md-6">
             <SkillBar name="PHP" value={80} />
             <SkillBar name="WordPress/CMS" value={90} />
             <SkillBar name="Photoshop" value={55} />

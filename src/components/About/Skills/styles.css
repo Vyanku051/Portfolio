@@ -96,6 +96,19 @@
     font-size: 16px;
   }
 
+/* Skills content layout */
+.skills-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+}
+
+.skills-content .col-lg-6 {
+  flex: 0 0 50%;
+  max-width: 50%;
+  padding: 0 15px;
+}
+
 /* ========================================
    MOBILE RESPONSIVE STYLES FOR SKILLS
    ======================================== */
@@ -138,6 +151,18 @@
     height: 18px !important;
     border-width: 1px !important;
   }
+  
+  /* Fix for two-column layout on mobile */
+  .skills-content .col-lg-6 {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+    margin-bottom: 1rem !important;
+    padding: 0 10px !important;
+  }
+  
+  .skills-content .col-lg-6:last-child {
+    margin-bottom: 0 !important;
+  }
 }
 
 @media (max-width: 480px) {
@@ -171,6 +196,10 @@
   .skills .progress-bar-wrap {
     height: 16px !important;
   }
+  
+  .skills-content .col-lg-6 {
+    padding: 0 5px !important;
+  }
 }
 
 /* Touch-friendly improvements for mobile */
@@ -181,6 +210,17 @@
   
   .skills .progress-bar-wrap {
     margin: 0 5px !important;
+  }
+}
+
+/* Animation improvements for mobile */
+@media (max-width: 768px) {
+  .skills .progress-bar {
+    transition: width 1s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  }
+  
+  .skills .progress-bar::before {
+    animation: shimmer 3s infinite !important;
   }
 }
   
