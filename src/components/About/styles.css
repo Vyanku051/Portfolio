@@ -95,21 +95,30 @@
 .about .content ul {
   list-style: none;
   padding: 0;
+  margin: 0;
+  width: 100%;
   font-family: 'Poppins', sans-serif;
   margin-bottom: 1.2rem;
 }
-
 .about .content ul li {
   margin-bottom: 16px;
   display: flex;
+  flex-direction: row;
   align-items: center;
   font-size: 1.08rem;
   color: #f8fafc; /* light gray text */
+  flex-wrap: wrap;
 }
-
 .about .content ul strong {
   margin-right: 10px;
   color: #F77F4B; /* coral */
+  display: inline;
+  margin-bottom: 0;
+}
+.about .content ul span {
+  display: inline;
+  min-width: 0;
+  word-break: break-word;
 }
 
 .about .content ul i {
@@ -197,9 +206,39 @@
   text-align: center;
 }
 
+/* --- About Info Row Responsive Layout --- */
 .about-info-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
   margin-top: 1.2rem;
   margin-bottom: 1.2rem;
+}
+.about-info-row .col-lg-6 {
+  flex: 0 0 50%;
+  max-width: 50%;
+  padding: 0 8px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 768px) {
+  .about-info-row {
+    flex-direction: column;
+    gap: 12px 0;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+  .about-info-row .col-lg-6 {
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding: 0;
+    margin-bottom: 10px;
+  }
+  .about-info-row .col-lg-6:last-child {
+    margin-bottom: 0;
+  }
 }
 
 .about-extra {
@@ -253,151 +292,253 @@
 
 @media (max-width: 1024px) {
   .about .row {
-    flex-direction: column;
     gap: 1.5rem;
   }
+
   .about .content {
-    max-width: 100%;
-    padding: 2rem 1rem;
+    padding: 2rem 1.5rem;
+    margin-top: 0.5rem;
   }
+
   .about .img-fluid {
-    width: 180px;
-    height: 180px;
+    width: 200px;
+    height: 200px;
   }
 }
 
 @media (max-width: 768px) {
   .about.section {
-    padding: 40px 0 !important;
+    padding: 40px 0;
+    min-height: auto;
   }
-  
+
   .about .container.section-title h2 {
-    font-size: 2rem !important;
+    font-size: 2rem;
+    margin-bottom: 0.8rem;
   }
-  
+
   .about .container.section-title p {
-    font-size: 1rem !important;
+    font-size: 1rem;
+    padding: 0 15px;
   }
-  
+
   .about-subtitle {
-    font-size: 1.1rem !important;
+    font-size: 1rem;
+    margin-bottom: 0.3rem;
   }
-  
+
   .about-highlight-card {
-    padding: 1.2rem 1rem !important;
-    font-size: 1rem !important;
-    margin-bottom: 1.5rem !important;
+    padding: 1.2rem 1rem;
+    margin: 0 auto 1.5rem auto;
+    font-size: 0.95rem;
+    border-radius: 12px;
   }
-  
+
   .about-avatar {
-    width: 90px !important;
-    height: 90px !important;
+    width: 90px;
+    height: 90px;
+    border-width: 3px;
   }
-  
+
   .about .col-lg-8.content {
-    padding: 1.5rem 1rem !important;
+    padding: 0 10px;
   }
-  
+
   .about-section-title {
-    font-size: 1.2rem !important;
+    font-size: 1.1rem;
+    margin-bottom: 0.4rem;
   }
-  
+
   .about-info-row {
-    margin-top: 1rem !important;
-    margin-bottom: 1rem !important;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
   }
-  
+
   .about .content ul li {
-    font-size: 1rem !important;
-    margin-bottom: 12px !important;
+    font-size: 1.08rem;
+    margin-bottom: 6px;
   }
-  
+
+  .about .content ul strong {
+    margin-right: 0;
+    display: block;
+    margin-bottom: 2px;
+  }
+
   .about .content .fst-italic {
-    font-size: 1rem !important;
+    font-size: 1rem;
+    margin-bottom: 0.8rem;
   }
-  
+
   .about .content .py-3 {
-    font-size: 1rem !important;
-    margin: 1rem 0 !important;
+    margin: 1rem 0;
+    color: #cccccc;
+    font-size: 1.05rem;
+    line-height: 1.6;
   }
-  
+
   .about-extra {
-    gap: 0.5rem !important;
-    margin-top: 1.2rem !important;
+    gap: 0.5rem;
+    margin-top: 1.2rem;
+    flex-direction: column;
+    align-items: center;
   }
-  
+
   .about-extra-badge {
-    font-size: 0.9rem !important;
-    padding: 0.3rem 0.9rem !important;
+    font-size: 0.9rem;
+    padding: 0.3rem 0.8rem;
+    width: 100%;
+    max-width: 280px;
+    justify-content: center;
   }
-  
+
   .about-extra-badge i {
-    font-size: 1rem !important;
+    margin-right: 0.4rem;
+    font-size: 1rem;
+  }
+
+  /* Improve two-column layout on mobile */
+  .about-info-row .col-lg-6 {
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-bottom: 1rem;
+  }
+
+  .about-info-row .col-lg-6:last-child {
+    margin-bottom: 0;
   }
 }
 
 @media (max-width: 480px) {
   .about.section {
-    padding: 30px 0 !important;
+    padding: 30px 0;
   }
-  
+
   .about .container.section-title h2 {
-    font-size: 1.8rem !important;
+    font-size: 1.8rem;
+    margin-bottom: 0.6rem;
   }
-  
+
   .about .container.section-title p {
-    font-size: 0.95rem !important;
+    font-size: 0.9rem;
+    padding: 0 10px;
   }
-  
+
   .about-subtitle {
-    font-size: 1rem !important;
+    font-size: 0.9rem;
+    margin-bottom: 0.2rem;
   }
-  
+
   .about-highlight-card {
-    padding: 1rem 0.8rem !important;
-    font-size: 0.95rem !important;
-    margin-bottom: 1.2rem !important;
+    padding: 1rem 0.8rem;
+    margin: 0 auto 1.2rem auto;
+    font-size: 0.9rem;
+    border-radius: 10px;
+    border-left-width: 3px;
   }
-  
+
   .about-avatar {
-    width: 80px !important;
-    height: 80px !important;
+    width: 80px;
+    height: 80px;
+    border-width: 2px;
   }
-  
+
   .about .col-lg-8.content {
-    padding: 1.2rem 0.8rem !important;
+    padding: 0 5px;
   }
-  
+
   .about-section-title {
-    font-size: 1.1rem !important;
+    font-size: 1rem;
+    margin-bottom: 0.3rem;
   }
-  
+
   .about .content ul li {
-    font-size: 0.95rem !important;
-    margin-bottom: 10px !important;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
   }
-  
+
   .about .content .fst-italic {
-    font-size: 0.95rem !important;
+    font-size: 0.95rem;
+    margin-bottom: 0.6rem;
   }
-  
+
   .about .content .py-3 {
-    font-size: 0.95rem !important;
+    margin: 0.8rem 0;
+    font-size: 0.9rem;
   }
-  
+
   .about-extra {
-    flex-direction: column !important;
-    align-items: center !important;
-    gap: 0.4rem !important;
+    gap: 0.4rem;
+    margin-top: 1rem;
   }
-  
+
   .about-extra-badge {
-    font-size: 0.85rem !important;
-    padding: 0.3rem 0.8rem !important;
+    font-size: 0.85rem;
+    padding: 0.25rem 0.6rem;
+    max-width: 250px;
   }
-  
+
   .about-extra-badge i {
-    font-size: 0.9rem !important;
+    font-size: 0.9rem;
+  }
+
+  /* Container padding adjustments */
+  .about .container {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+
+/* Additional mobile improvements */
+@media (max-width: 768px) {
+  .about .content {
+    border-radius: 15px;
+    padding: 1.5rem 1rem;
+    margin-top: 0;
+  }
+
+  .about .content h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  /* Better touch targets */
+  .about-extra-badge {
+    min-height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Improved spacing for mobile */
+  .about .row {
+    margin: 0;
+  }
+
+  .about .col-lg-8 {
+    padding: 0;
+  }
+}
+
+/* Landscape orientation improvements */
+@media (max-width: 768px) and (orientation: landscape) {
+  .about.section {
+    padding: 20px 0;
+  }
+
+  .about-highlight-card {
+    margin-bottom: 1rem;
+  }
+
+  .about-extra {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .about-extra-badge {
+    width: auto;
+    max-width: none;
   }
 }
 
@@ -411,5 +552,33 @@
   
   .about-info-row .col-lg-6:last-child {
     margin-bottom: 0 !important;
+  }
+} 
+
+/* --- Mobile: Change order of About blocks --- */
+@media (max-width: 768px) {
+  .about.section {
+    display: flex;
+    flex-direction: column;
+  }
+  .about .container.section-title {
+    order: 1;
+  }
+  .about .container:not(.section-title) {
+    order: 2;
+  }
+} 
+
+@media (max-width: 768px) {
+  .about .content {
+    padding: 1.5rem 1rem;
+    font-size: 1rem;
+  }
+  .about .content h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+  .about .content ul li {
+    font-size: 1.08rem;
   }
 } 

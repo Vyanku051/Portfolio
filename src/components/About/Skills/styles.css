@@ -61,7 +61,7 @@
   }
   
   .skills .progress-bar {
-    height: 100%;
+    height: 20px;
     width: 0;
     background: linear-gradient(135deg, #E041A2 0%, #F77F4B 100%);
     border-radius: 18px;
@@ -115,112 +115,400 @@
 
 @media (max-width: 768px) {
   .skills {
-    padding: 60px 0 !important;
+    padding: 60px 0;
   }
   
   .skills .section-title h2 {
-    font-size: 2rem !important;
-    margin-bottom: 1rem !important;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    letter-spacing: 0.5px;
   }
   
   .skills .section-title p {
-    font-size: 16px !important;
-    padding: 0 20px !important;
+    font-size: 16px;
+    padding: 0 20px;
+    line-height: 1.5;
   }
   
   .skills .progress {
-    height: 50px !important;
-    margin-bottom: 20px !important;
+    height: 50px;
+    margin-bottom: 20px;
+    padding: 0 10px;
   }
   
   .skills .progress .skill {
-    font-size: 13px !important;
-    margin-bottom: 10px !important;
-    flex-direction: column !important;
-    align-items: flex-start !important;
-    gap: 5px !important;
+    font-size: 13px;
+    margin-bottom: 10px;
+    /* Keep row layout for mobile */
+    flex-direction: row;
+    align-items: center;
+    gap: 0;
+    padding: 0 2px;
   }
   
   .skills .progress .val {
-    font-size: 14px !important;
-    margin-left: 0 !important;
-    align-self: flex-end !important;
+    font-size: 14px;
+    margin-left: 0;
+    align-self: flex-end;
   }
   
   .skills .progress-bar-wrap {
-    height: 18px !important;
-    border-width: 1px !important;
+    height: 20px;
+    border-width: 1px;
+    margin: 0 5px;
   }
   
   /* Fix for two-column layout on mobile */
   .skills-content .col-lg-6 {
-    flex: 0 0 100% !important;
-    max-width: 100% !important;
-    margin-bottom: 1rem !important;
-    padding: 0 10px !important;
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-bottom: 1rem;
+    padding: 0 10px;
   }
   
   .skills-content .col-lg-6:last-child {
-    margin-bottom: 0 !important;
+    margin-bottom: 0;
+  }
+
+  /* Container adjustments */
+  .skills .container {
+    padding-left: 15px;
+    padding-right: 15px;
   }
 }
 
 @media (max-width: 480px) {
   .skills {
-    padding: 40px 0 !important;
+    padding: 40px 0;
   }
   
   .skills .section-title h2 {
-    font-size: 1.8rem !important;
+    font-size: 1.8rem;
+    margin-bottom: 0.8rem;
   }
   
   .skills .section-title p {
-    font-size: 14px !important;
-    padding: 0 15px !important;
+    font-size: 14px;
+    padding: 0 15px;
+    line-height: 1.4;
   }
   
   .skills .progress {
-    height: 45px !important;
-    margin-bottom: 18px !important;
+    height: 45px;
+    margin-bottom: 18px;
+    padding: 0 5px;
   }
   
   .skills .progress .skill {
-    font-size: 12px !important;
-    margin-bottom: 8px !important;
+    font-size: 12px;
+    margin-bottom: 8px;
+    gap: 0;
+    padding: 0 1px;
   }
   
   .skills .progress .val {
-    font-size: 13px !important;
+    font-size: 13px;
   }
   
   .skills .progress-bar-wrap {
-    height: 16px !important;
+    height: 20px;
+    margin: 0 3px;
   }
   
   .skills-content .col-lg-6 {
-    padding: 0 5px !important;
+    padding: 0 5px;
+    margin-bottom: 0.8rem;
+  }
+
+  /* Container adjustments for very small screens */
+  .skills .container {
+    padding-left: 10px;
+    padding-right: 10px;
   }
 }
 
 /* Touch-friendly improvements for mobile */
 @media (max-width: 768px) {
   .skills .progress {
-    padding: 0 10px !important;
+    padding: 0 10px;
   }
   
   .skills .progress-bar-wrap {
-    margin: 0 5px !important;
+    margin: 0 5px;
+  }
+
+  /* Better spacing for skill labels */
+  .skills .progress .skill {
+    padding: 0 2px;
   }
 }
 
 /* Animation improvements for mobile */
 @media (max-width: 768px) {
   .skills .progress-bar {
-    transition: width 1s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    transition: width 1s cubic-bezier(0.4, 0, 0.2, 1);
   }
   
   .skills .progress-bar::before {
-    animation: shimmer 3s infinite !important;
+    animation: shimmer 3s infinite;
+  }
+}
+
+/* Additional mobile improvements */
+@media (max-width: 768px) {
+  /* Better container spacing */
+  .skills .container.section-title {
+    margin-bottom: 2rem;
+  }
+
+  /* Improved row spacing */
+  .skills-content {
+    gap: 0;
+  }
+
+  /* Better skill bar spacing */
+  .skills .progress {
+    margin-bottom: 25px;
+  }
+
+  .skills .progress:last-child {
+    margin-bottom: 0;
+  }
+}
+
+/* Landscape orientation improvements */
+@media (max-width: 768px) and (orientation: landscape) {
+  .skills {
+    padding: 40px 0;
+  }
+
+  .skills .section-title h2 {
+    font-size: 1.8rem;
+  }
+
+  .skills .section-title p {
+    font-size: 15px;
+  }
+
+  .skills .progress {
+    height: 40px;
+    margin-bottom: 15px;
+  }
+}
+
+/* Very small screen optimizations */
+@media (max-width: 360px) {
+  .skills .section-title h2 {
+    font-size: 1.6rem;
+  }
+
+  .skills .section-title p {
+    font-size: 13px;
+    padding: 0 10px;
+  }
+
+  .skills .progress {
+    height: 40px;
+    margin-bottom: 15px;
+  }
+
+  .skills .progress .skill {
+    font-size: 11px;
+  }
+
+  .skills .progress .val {
+    font-size: 12px;
+  }
+
+  .skills .progress-bar-wrap {
+    height: 14px;
+  }
+}
+
+/* --- Fix skill bar stacking and overlap issues --- */
+.skills .progress {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  margin-bottom: 28px;
+  overflow: visible;
+  position: relative;
+  z-index: 1;
+}
+
+.skills .progress:last-child {
+  margin-bottom: 0;
+}
+
+.skills .progress .skill {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 6px;
+  gap: 0;
+  padding: 0 2px;
+}
+
+.skills .progress-bar-wrap {
+  width: 100%;
+  overflow: visible;
+  position: relative;
+  z-index: 1;
+}
+
+.skills .progress-bar {
+  min-width: 0;
+  max-width: 100%;
+  overflow: visible;
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 768px) {
+  .skills .progress {
+    margin-bottom: 22px;
+    padding: 0 2px;
+  }
+  .skills .progress .skill {
+    font-size: 13px;
+    margin-bottom: 6px;
+    padding: 0 2px;
+  }
+}
+
+@media (max-width: 480px) {
+  .skills .progress {
+    margin-bottom: 18px;
+    padding: 0 1px;
+  }
+  .skills .progress .skill {
+    font-size: 12px;
+    margin-bottom: 5px;
+    padding: 0 1px;
+  }
+}
+
+/* --- Force single column for all skills --- */
+.skills-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.skills-content .col-lg-6 {
+  flex: 0 0 100%;
+  max-width: 100%;
+  width: 100%;
+  padding: 0;
+  margin-bottom: 0;
+}
+
+/* --- Ensure progress bar is visible and styled --- */
+.skills .progress-bar-wrap {
+  width: 100%;
+  height: 20px;
+  background: rgba(28, 30, 37, 0.8);
+  border-radius: 25px;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.3), 0 2px 8px rgba(224, 65, 162, 0.2);
+  overflow: hidden;
+  position: relative;
+  border: 2px solid rgba(224, 65, 162, 0.3);
+  margin-bottom: 0;
+}
+
+.skills .progress-bar {
+  min-width: 0;
+  max-width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #E041A2 0%, #F77F4B 100%);
+  border-radius: 18px;
+  box-shadow: 0 2px 8px rgba(224, 65, 162, 0.4), inset 0 1px 0 rgba(255,255,255,0.2);
+  transition: width 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+/* --- Add spacing between each skill --- */
+.skills .progress {
+  margin-bottom: 28px;
+}
+.skills .progress:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .skills-content {
+    gap: 0;
+  }
+  .skills-content .col-lg-6 {
+    padding: 0;
+    margin-bottom: 0;
+  }
+  .skills .progress-bar-wrap {
+    height: 20px;
+  }
+  .skills .progress {
+    margin-bottom: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .skills .progress-bar-wrap {
+    height: 20px;
+  }
+  .skills .progress {
+    margin-bottom: 16px;
+  }
+}
+  
+/* --- Make progress bars same height on all screens --- */
+.skills .progress-bar-wrap {
+  height: 20px !important;
+}
+.skills .progress-bar {
+  height: 20px !important;
+}
+
+@media (max-width: 768px) {
+  .skills .progress-bar-wrap {
+    height: 20px !important;
+  }
+  .skills .progress-bar {
+    height: 20px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .skills .progress-bar-wrap {
+    height: 20px !important;
+  }
+  .skills .progress-bar {
+    height: 20px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .about .content {
+    padding: 0.7rem 0.5rem;
+    font-size: 0.95rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+  .about .content h2 {
+    font-size: 1.05rem;
+    margin-bottom: 0.3rem;
+  }
+  .about .content ul li {
+    font-size: 0.95rem;
+    margin-bottom: 6px;
+  }
+  .about .content .fst-italic,
+  .about .content .py-3 {
+    font-size: 0.95rem;
+    margin: 0.5rem 0;
   }
 }
   

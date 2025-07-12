@@ -248,56 +248,103 @@ body {
     flex-direction: column !important;
     gap: 2rem !important;
   }
-  
+
   .about .img-fluid {
     width: 180px !important;
     height: 180px !important;
-    margin: 0 auto !important;
   }
-  
+
   .about .content {
-    padding: 1.5rem 1rem !important;
-    margin-top: 0 !important;
+    max-width: 100% !important;
+    padding: 2rem 1rem !important;
   }
-  
+
   .about .content h2 {
     font-size: 1.5rem !important;
   }
-  
+
   .about .content ul li {
-    font-size: 1rem !important;
+    font-size: 0.95rem !important;
     margin-bottom: 12px !important;
   }
-  
+
   .about .container.section-title h2 {
     font-size: 2rem !important;
   }
-  
+
   .about .container.section-title p {
     font-size: 1rem !important;
+    padding: 0 15px !important;
+  }
+
+  /* Fix for two-column layout on mobile */
+  .about-info-row .col-lg-6 {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+    margin-bottom: 1rem !important;
+  }
+
+  .about-info-row .col-lg-6:last-child {
+    margin-bottom: 0 !important;
+  }
+
+  /* Better spacing for mobile */
+  .about .content ul li {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 4px !important;
+  }
+
+  .about .content ul strong {
+    margin-right: 0 !important;
+    display: block !important;
+    margin-bottom: 2px !important;
+  }
+
+  /* Improve badge layout on mobile */
+  .about-extra {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 0.5rem !important;
+  }
+
+  .about-extra-badge {
+    width: 100% !important;
+    max-width: 280px !important;
+    justify-content: center !important;
   }
 }
 
 @media (max-width: 480px) {
   .about .img-fluid {
-    width: 140px !important;
-    height: 140px !important;
+    width: 150px !important;
+    height: 150px !important;
   }
-  
+
   .about .content {
-    padding: 1rem 0.8rem !important;
+    padding: 1.5rem 0.8rem !important;
   }
-  
+
   .about .content h2 {
     font-size: 1.3rem !important;
   }
-  
+
   .about .content ul li {
-    font-size: 0.95rem !important;
+    font-size: 0.9rem !important;
   }
-  
+
   .about .container.section-title h2 {
     font-size: 1.8rem !important;
+  }
+
+  .about .container.section-title p {
+    font-size: 0.9rem !important;
+    padding: 0 10px !important;
+  }
+
+  .about-extra-badge {
+    max-width: 250px !important;
+    font-size: 0.85rem !important;
   }
 }
 
@@ -604,5 +651,106 @@ body {
   
   .text-light {
     color: #f8fafc !important;
+  }
+}
+
+/* Skills Section Mobile Optimizations */
+@media (max-width: 768px) {
+  .skills .section-title h2 {
+    font-size: 2rem !important;
+    margin-bottom: 1rem !important;
+  }
+
+  .skills .section-title p {
+    font-size: 16px !important;
+    padding: 0 20px !important;
+  }
+
+  .skills .progress {
+    height: 50px !important;
+    margin-bottom: 20px !important;
+    padding: 0 10px !important;
+  }
+
+  .skills .progress .skill {
+    font-size: 13px !important;
+    margin-bottom: 10px !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 5px !important;
+  }
+
+  .skills .progress .val {
+    font-size: 14px !important;
+    margin-left: 0 !important;
+    align-self: flex-end !important;
+  }
+
+  .skills .progress-bar-wrap {
+    height: 18px !important;
+    border-width: 1px !important;
+    margin: 0 5px !important;
+  }
+
+  /* Fix for two-column layout on mobile */
+  .skills-content .col-lg-6 {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+    margin-bottom: 1rem !important;
+    padding: 0 10px !important;
+  }
+
+  .skills-content .col-lg-6:last-child {
+    margin-bottom: 0 !important;
+  }
+
+  /* Container adjustments */
+  .skills .container {
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .skills .section-title h2 {
+    font-size: 1.8rem !important;
+    margin-bottom: 0.8rem !important;
+  }
+
+  .skills .section-title p {
+    font-size: 14px !important;
+    padding: 0 15px !important;
+  }
+
+  .skills .progress {
+    height: 45px !important;
+    margin-bottom: 18px !important;
+    padding: 0 5px !important;
+  }
+
+  .skills .progress .skill {
+    font-size: 12px !important;
+    margin-bottom: 8px !important;
+    gap: 3px !important;
+  }
+
+  .skills .progress .val {
+    font-size: 13px !important;
+  }
+
+  .skills .progress-bar-wrap {
+    height: 16px !important;
+    margin: 0 3px !important;
+  }
+
+  .skills-content .col-lg-6 {
+    padding: 0 5px !important;
+    margin-bottom: 0.8rem !important;
+  }
+
+  /* Container adjustments for very small screens */
+  .skills .container {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
   }
 }
